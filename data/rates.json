@@ -63,15 +63,15 @@
   "quotes": {
     "MYR": {
       "value": "19.9498145267",
-      "effectiveDate": "2026-12-15",
+      "effectiveDate": "2026-12-16",
       "source": "Банк России + Bank Negara Malaysia; кросс-курс через USD",
       "sourceUrl": "https://www.bnm.gov.my/exchange-rates",
       "componentDates": {
         "USD_RUB": "2026-12-16",
-        "USD_MYR": "2026-12-15"
+        "USD_MYR": "2026-12-16"
       }
     }
   },
   "status": "loaded",
-  "fetchedAt": "2026-12-16T01:22:17.905Z"
+  "fetchedAt": "2026-12-16T16:07:36.883Z"
 }
