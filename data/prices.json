@@ -5,7 +5,7 @@
   "cities": {
     "danang": {
       "currency": "VND",
-      "fetchedAt": "2026-12-16T16:07:36.883Z",
+      "fetchedAt": "2026-12-17T11:46:35.268Z",
       "items": {
         "rent": {
           "amount": "8000000.00",
@@ -17,7 +17,7 @@
           "source": "Da Nang Apartments",
           "sourceUrl": "https://danangapartment.net/",
           "sourceDate": "2026-12-12",
-          "checkedAt": "2026-12-16T16:07:36.883Z",
+          "checkedAt": "2026-12-17T11:46:35.268Z",
           "maxCheckAgeDays": 7,
           "low": 4900000,
           "high": 80000000,
@@ -60,7 +60,7 @@
             },
             {
               "amount": 6000000,
-              "sourceDate": "2026-12-16",
+              "sourceDate": "2026-12-17",
               "url": "https://danangapartment.net/en/rentals/1-bedroom-apartment-nguyen-khac-nhu-hoa-khanh",
               "minimumMonths": null
             },
@@ -102,7 +102,7 @@
           "source": "Nomadlio",
           "sourceUrl": "https://nomadlio.com/da-nang/cost-of-living/",
           "sourceDate": "2026-11-16",
-          "checkedAt": "2026-12-16T16:07:36.883Z",
+          "checkedAt": "2026-12-17T11:46:35.268Z",
           "note": "Одинаковая корзина для сравнения: продукты, 20 приёмов пищи в недорогом кафе и 12 кофе в месяц. Это выбранный сценарий питания, не универсальная норма.",
           "components": [
             {
@@ -207,7 +207,7 @@
           "source": "Nomadlio",
           "sourceUrl": "https://nomadlio.com/da-nang/cost-of-living/",
           "sourceDate": "2026-11-16",
-          "checkedAt": "2026-12-16T16:07:36.883Z",
+          "checkedAt": "2026-12-17T11:46:35.268Z",
           "note": "Коммунальные услуги небольшой квартиры по данным источника. Площадь не указана.",
           "components": []
         },
@@ -221,7 +221,7 @@
           "source": "Nomadlio",
           "sourceUrl": "https://nomadlio.com/da-nang/cost-of-living/",
           "sourceDate": "2026-11-16",
-          "checkedAt": "2026-12-16T16:07:36.883Z",
+          "checkedAt": "2026-12-17T11:46:35.268Z",
           "note": "Отдельный домашний интернет. В этом сценарии не включён в аренду.",
           "components": []
         },
@@ -249,7 +249,7 @@
           "source": "Nomadlio",
           "sourceUrl": "https://nomadlio.com/da-nang/cost-of-living/",
           "sourceDate": "2026-11-16",
-          "checkedAt": "2026-12-16T16:07:36.883Z",
+          "checkedAt": "2026-12-17T11:46:35.268Z",
           "note": "20 поездок на такси по 5 км в месяц: посадка + расстояние. Без ожидания, повышенного спроса и аэропортовых сборов.",
           "components": [
             {
@@ -278,7 +278,7 @@
           "source": "Nomadlio",
           "sourceUrl": "https://nomadlio.com/da-nang/cost-of-living/",
           "sourceDate": "2026-11-16",
-          "checkedAt": "2026-12-16T16:07:36.883Z",
+          "checkedAt": "2026-12-17T11:46:35.268Z",
           "note": "Квартира с тремя спальнями вне центра. Ориентир для семьи, не конкретное предложение; депозит отдельно.",
           "components": []
         },
@@ -292,7 +292,7 @@
           "source": "Nomadlio",
           "sourceUrl": "https://nomadlio.com/da-nang/cost-of-living/",
           "sourceDate": "2026-11-16",
-          "checkedAt": "2026-12-16T16:07:36.883Z",
+          "checkedAt": "2026-12-17T11:46:35.268Z",
           "note": "Коммунальные услуги для квартиры 85 м². Это выбранный ориентир площади, а не норматив на семью.",
           "components": []
         }
@@ -300,7 +300,7 @@
     },
     "nhatrang": {
       "currency": "VND",
-      "fetchedAt": "2026-12-16T16:07:36.883Z",
+      "fetchedAt": "2026-12-17T11:46:35.268Z",
       "items": {
         "rent": {
           "amount": "195.41",
@@ -312,7 +312,7 @@
           "source": "Nomadlio",
           "sourceUrl": "https://nomadlio.com/nha-trang/cost-of-living/",
           "sourceDate": "2026-11-16",
-          "checkedAt": "2026-12-16T16:07:36.883Z",
+          "checkedAt": "2026-12-17T11:46:35.268Z",
           "note": "Квартира с одной спальней вне центра. Рыночный ориентир, не предложение конкретного владельца. Депозит отдельно.",
           "components": []
         },
@@ -326,7 +326,7 @@
           "source": "Nomadlio",
           "sourceUrl": "https://nomadlio.com/nha-trang/cost-of-living/",
           "sourceDate": "2026-11-16",
-          "checkedAt": "2026-12-16T16:07:36.883Z",
+          "checkedAt": "2026-12-17T11:46:35.268Z",
           "note": "Одинаковая корзина для сравнения: продукты, 20 приёмов пищи в недорогом кафе и 12 кофе в месяц. Это выбранный сценарий питания, не универсальная норма.",
           "components": [
             {
@@ -431,7 +431,7 @@
           "source": "Nomadlio",
           "sourceUrl": "https://nomadlio.com/nha-trang/cost-of-living/",
           "sourceDate": "2026-11-16",
-          "checkedAt": "2026-12-16T16:07:36.883Z",
+          "checkedAt": "2026-12-17T11:46:35.268Z",
           "note": "Коммунальные услуги небольшой квартиры по данным источника. Площадь не указана.",
           "components": []
         },
@@ -445,7 +445,7 @@
           "source": "Nomadlio",
           "sourceUrl": "https://nomadlio.com/nha-trang/cost-of-living/",
           "sourceDate": "2026-11-16",
-          "checkedAt": "2026-12-16T16:07:36.883Z",
+          "checkedAt": "2026-12-17T11:46:35.268Z",
           "note": "Отдельный домашний интернет. В этом сценарии не включён в аренду.",
           "components": []
         },
@@ -473,7 +473,7 @@
           "source": "Nomadlio",
           "sourceUrl": "https://nomadlio.com/nha-trang/cost-of-living/",
           "sourceDate": "2026-11-16",
-          "checkedAt": "2026-12-16T16:07:36.883Z",
+          "checkedAt": "2026-12-17T11:46:35.268Z",
           "note": "20 поездок на такси по 5 км в месяц: посадка + расстояние. Без ожидания, повышенного спроса и аэропортовых сборов.",
           "components": [
             {
@@ -502,7 +502,7 @@
           "source": "Nomadlio",
           "sourceUrl": "https://nomadlio.com/nha-trang/cost-of-living/",
           "sourceDate": "2026-11-16",
-          "checkedAt": "2026-12-16T16:07:36.883Z",
+          "checkedAt": "2026-12-17T11:46:35.268Z",
           "note": "Квартира с тремя спальнями вне центра. Ориентир для семьи, не конкретное предложение; депозит отдельно.",
           "components": []
         },
@@ -516,7 +516,7 @@
           "source": "Nomadlio",
           "sourceUrl": "https://nomadlio.com/nha-trang/cost-of-living/",
           "sourceDate": "2026-11-16",
-          "checkedAt": "2026-12-16T16:07:36.883Z",
+          "checkedAt": "2026-12-17T11:46:35.268Z",
           "note": "Коммунальные услуги для квартиры 85 м². Это выбранный ориентир площади, а не норматив на семью.",
           "components": []
         }
@@ -524,7 +524,7 @@
     },
     "bangkok": {
       "currency": "THB",
-      "fetchedAt": "2026-12-16T16:07:36.883Z",
+      "fetchedAt": "2026-12-17T11:46:35.268Z",
       "items": {
         "rent": {
           "amount": "361.78",
@@ -536,7 +536,7 @@
           "source": "Nomadlio",
           "sourceUrl": "https://nomadlio.com/bangkok/cost-of-living/",
           "sourceDate": "2026-11-16",
-          "checkedAt": "2026-12-16T16:07:36.883Z",
+          "checkedAt": "2026-12-17T11:46:35.268Z",
           "note": "Квартира с одной спальней вне центра. Рыночный ориентир, не предложение конкретного владельца. Депозит отдельно.",
           "components": []
         },
@@ -550,7 +550,7 @@
           "source": "Nomadlio",
           "sourceUrl": "https://nomadlio.com/bangkok/cost-of-living/",
           "sourceDate": "2026-11-16",
-          "checkedAt": "2026-12-16T16:07:36.883Z",
+          "checkedAt": "2026-12-17T11:46:35.268Z",
           "note": "Одинаковая корзина для сравнения: продукты, 20 приёмов пищи в недорогом кафе и 12 кофе в месяц. Это выбранный сценарий питания, не универсальная норма.",
           "components": [
             {
@@ -655,7 +655,7 @@
           "source": "Nomadlio",
           "sourceUrl": "https://nomadlio.com/bangkok/cost-of-living/",
           "sourceDate": "2026-11-16",
-          "checkedAt": "2026-12-16T16:07:36.883Z",
+          "checkedAt": "2026-12-17T11:46:35.268Z",
           "note": "Коммунальные услуги небольшой квартиры по данным источника. Площадь не указана.",
           "components": []
         },
@@ -669,7 +669,7 @@
           "source": "Nomadlio",
           "sourceUrl": "https://nomadlio.com/bangkok/cost-of-living/",
           "sourceDate": "2026-11-16",
-          "checkedAt": "2026-12-16T16:07:36.883Z",
+          "checkedAt": "2026-12-17T11:46:35.268Z",
           "note": "Отдельный домашний интернет. В этом сценарии не включён в аренду.",
           "components": []
         },
@@ -683,7 +683,7 @@
           "source": "Nomadlio",
           "sourceUrl": "https://nomadlio.com/bangkok/cost-of-living/",
           "sourceDate": "2026-11-16",
-          "checkedAt": "2026-12-16T16:07:36.883Z",
+          "checkedAt": "2026-12-17T11:46:35.268Z",
           "note": "Ориентир стоимости мобильного пакета. Оператор, объём трафика и условия подключения зависят от выбранного тарифа.",
           "components": []
         },
@@ -697,7 +697,7 @@
           "basis": "person",
           "period": "monthly",
           "sourceDate": "2023-07-12",
-          "checkedAt": "2026-12-16T01:22:17.905Z",
+          "checkedAt": "2026-12-17T11:46:35.268Z",
           "note": "20 поездок по 5 км на большом такси по счётчику: первый километр уже входит в начальную плату, оплачиваются ещё 4 км. Без пробок, вызова, платных дорог и аэропортовых сборов. Это опубликованная государственная сетка, не цена Grab. Статья обновлена в 2023 году; проверка страницы не подтверждает отсутствие более нового тарифа.",
           "components": [
             {
@@ -726,7 +726,7 @@
           "source": "Nomadlio",
           "sourceUrl": "https://nomadlio.com/bangkok/cost-of-living/",
           "sourceDate": "2026-11-16",
-          "checkedAt": "2026-12-16T16:07:36.883Z",
+          "checkedAt": "2026-12-17T11:46:35.268Z",
           "note": "Квартира с тремя спальнями вне центра. Ориентир для семьи, не конкретное предложение; депозит отдельно.",
           "components": []
         },
@@ -740,7 +740,7 @@
           "source": "Nomadlio",
           "sourceUrl": "https://nomadlio.com/bangkok/cost-of-living/",
           "sourceDate": "2026-11-16",
-          "checkedAt": "2026-12-16T16:07:36.883Z",
+          "checkedAt": "2026-12-17T11:46:35.268Z",
           "note": "Коммунальные услуги для квартиры 85 м². Это выбранный ориентир площади, а не норматив на семью.",
           "components": []
         }
@@ -748,7 +748,7 @@
     },
     "bali": {
       "currency": "IDR",
-      "fetchedAt": "2026-12-16T16:07:36.883Z",
+      "fetchedAt": "2026-12-17T11:46:35.268Z",
       "items": {
         "rent": {
           "amount": "815.10",
@@ -760,7 +760,7 @@
           "source": "Nomadlio",
           "sourceUrl": "https://nomadlio.com/bali-island/cost-of-living/",
           "sourceDate": "2026-11-16",
-          "checkedAt": "2026-12-16T16:07:36.883Z",
+          "checkedAt": "2026-12-17T11:46:35.268Z",
           "note": "Квартира с одной спальней вне центра. Рыночный ориентир, не предложение конкретного владельца. Депозит отдельно.",
           "components": []
         },
@@ -774,7 +774,7 @@
           "source": "Nomadlio",
           "sourceUrl": "https://nomadlio.com/bali-island/cost-of-living/",
           "sourceDate": "2026-11-16",
-          "checkedAt": "2026-12-16T16:07:36.883Z",
+          "checkedAt": "2026-12-17T11:46:35.268Z",
           "note": "Одинаковая корзина для сравнения: продукты, 20 приёмов пищи в недорогом кафе и 12 кофе в месяц. Это выбранный сценарий питания, не универсальная норма.",
           "components": [
             {
@@ -879,7 +879,7 @@
           "source": "Nomadlio",
           "sourceUrl": "https://nomadlio.com/bali-island/cost-of-living/",
           "sourceDate": "2026-11-16",
-          "checkedAt": "2026-12-16T16:07:36.883Z",
+          "checkedAt": "2026-12-17T11:46:35.268Z",
           "note": "Источник публикует коммунальные услуги для 85 м². Это ориентир для этой площади; фактический счёт небольшой квартиры может отличаться.",
           "components": []
         },
@@ -893,7 +893,7 @@
           "source": "Nomadlio",
           "sourceUrl": "https://nomadlio.com/bali-island/cost-of-living/",
           "sourceDate": "2026-11-16",
-          "checkedAt": "2026-12-16T16:07:36.883Z",
+          "checkedAt": "2026-12-17T11:46:35.268Z",
           "note": "Отдельный домашний интернет. В этом сценарии не включён в аренду.",
           "components": []
         },
@@ -907,7 +907,7 @@
           "source": "Nomadlio",
           "sourceUrl": "https://nomadlio.com/bali-island/cost-of-living/",
           "sourceDate": "2026-11-16",
-          "checkedAt": "2026-12-16T16:07:36.883Z",
+          "checkedAt": "2026-12-17T11:46:35.268Z",
           "note": "Ориентир стоимости мобильного пакета. Оператор, объём трафика и условия подключения зависят от выбранного тарифа.",
           "components": []
         },
@@ -921,7 +921,7 @@
           "source": "Nomadlio",
           "sourceUrl": "https://nomadlio.com/bali-island/cost-of-living/",
           "sourceDate": "2026-11-16",
-          "checkedAt": "2026-12-16T16:07:36.883Z",
+          "checkedAt": "2026-12-17T11:46:35.268Z",
           "note": "20 поездок на такси по 5 км в месяц: посадка + расстояние. Без ожидания, повышенного спроса и аэропортовых сборов.",
           "components": [
             {
@@ -950,7 +950,7 @@
           "source": "Nomadlio",
           "sourceUrl": "https://nomadlio.com/bali-island/cost-of-living/",
           "sourceDate": "2026-11-16",
-          "checkedAt": "2026-12-16T16:07:36.883Z",
+          "checkedAt": "2026-12-17T11:46:35.268Z",
           "note": "Квартира с тремя спальнями вне центра. Ориентир для семьи, не конкретное предложение; депозит отдельно.",
           "components": []
         },
@@ -964,7 +964,7 @@
           "source": "Nomadlio",
           "sourceUrl": "https://nomadlio.com/bali-island/cost-of-living/",
           "sourceDate": "2026-11-16",
-          "checkedAt": "2026-12-16T16:07:36.883Z",
+          "checkedAt": "2026-12-17T11:46:35.268Z",
           "note": "Коммунальные услуги для квартиры 85 м². Это выбранный ориентир площади, а не норматив на семью.",
           "components": []
         }
@@ -972,7 +972,7 @@
     },
     "kl": {
       "currency": "MYR",
-      "fetchedAt": "2026-12-16T16:07:36.883Z",
+      "fetchedAt": "2026-12-17T11:46:35.268Z",
       "items": {
         "rent": {
           "amount": "352.26",
@@ -984,7 +984,7 @@
           "source": "Nomadlio",
           "sourceUrl": "https://nomadlio.com/kuala-lumpur/cost-of-living/",
           "sourceDate": "2026-11-16",
-          "checkedAt": "2026-12-16T16:07:36.883Z",
+          "checkedAt": "2026-12-17T11:46:35.268Z",
           "note": "Квартира с одной спальней вне центра. Рыночный ориентир, не предложение конкретного владельца. Депозит отдельно.",
           "components": []
         },
@@ -998,7 +998,7 @@
           "source": "Nomadlio",
           "sourceUrl": "https://nomadlio.com/kuala-lumpur/cost-of-living/",
           "sourceDate": "2026-11-16",
-          "checkedAt": "2026-12-16T16:07:36.883Z",
+          "checkedAt": "2026-12-17T11:46:35.268Z",
           "note": "Одинаковая корзина для сравнения: продукты, 20 приёмов пищи в недорогом кафе и 12 кофе в месяц. Это выбранный сценарий питания, не универсальная норма.",
           "components": [
             {
@@ -1103,7 +1103,7 @@
           "source": "Nomadlio",
           "sourceUrl": "https://nomadlio.com/kuala-lumpur/cost-of-living/",
           "sourceDate": "2026-11-16",
-          "checkedAt": "2026-12-16T16:07:36.883Z",
+          "checkedAt": "2026-12-17T11:46:35.268Z",
           "note": "Коммунальные услуги небольшой квартиры по данным источника. Площадь не указана.",
           "components": []
         },
@@ -1117,7 +1117,7 @@
           "source": "Nomadlio",
           "sourceUrl": "https://nomadlio.com/kuala-lumpur/cost-of-living/",
           "sourceDate": "2026-11-16",
-          "checkedAt": "2026-12-16T16:07:36.883Z",
+          "checkedAt": "2026-12-17T11:46:35.268Z",
           "note": "Отдельный домашний интернет. В этом сценарии не включён в аренду.",
           "components": []
         },
@@ -1131,7 +1131,7 @@
           "source": "Nomadlio",
           "sourceUrl": "https://nomadlio.com/kuala-lumpur/cost-of-living/",
           "sourceDate": "2026-11-16",
-          "checkedAt": "2026-12-16T16:07:36.883Z",
+          "checkedAt": "2026-12-17T11:46:35.268Z",
           "note": "Ориентир стоимости мобильного пакета. Оператор, объём трафика и условия подключения зависят от выбранного тарифа.",
           "components": []
         },
@@ -1145,7 +1145,7 @@
           "source": "Nomadlio",
           "sourceUrl": "https://nomadlio.com/kuala-lumpur/cost-of-living/",
           "sourceDate": "2026-11-16",
-          "checkedAt": "2026-12-16T16:07:36.883Z",
+          "checkedAt": "2026-12-17T11:46:35.268Z",
           "note": "20 поездок на такси по 5 км в месяц: посадка + расстояние. Без ожидания, повышенного спроса и аэропортовых сборов.",
           "components": [
             {
@@ -1174,7 +1174,7 @@
           "source": "Nomadlio",
           "sourceUrl": "https://nomadlio.com/kuala-lumpur/cost-of-living/",
           "sourceDate": "2026-11-16",
-          "checkedAt": "2026-12-16T16:07:36.883Z",
+          "checkedAt": "2026-12-17T11:46:35.268Z",
           "note": "Квартира с тремя спальнями вне центра. Ориентир для семьи, не конкретное предложение; депозит отдельно.",
           "components": []
         },
@@ -1188,7 +1188,7 @@
           "source": "Nomadlio",
           "sourceUrl": "https://nomadlio.com/kuala-lumpur/cost-of-living/",
           "sourceDate": "2026-11-16",
-          "checkedAt": "2026-12-16T16:07:36.883Z",
+          "checkedAt": "2026-12-17T11:46:35.268Z",
           "note": "Коммунальные услуги для квартиры 85 м². Это выбранный ориентир площади, а не норматив на семью.",
           "components": []
         }
@@ -1196,7 +1196,7 @@
     },
     "tbilisi": {
       "currency": "GEL",
-      "fetchedAt": "2026-12-16T16:07:36.883Z",
+      "fetchedAt": "2026-12-17T11:46:35.268Z",
       "items": {
         "rent": {
           "amount": "497.86",
@@ -1208,7 +1208,7 @@
           "source": "Nomadlio",
           "sourceUrl": "https://nomadlio.com/tbilisi/cost-of-living/",
           "sourceDate": "2026-11-16",
-          "checkedAt": "2026-12-16T16:07:36.883Z",
+          "checkedAt": "2026-12-17T11:46:35.268Z",
           "note": "Квартира с одной спальней вне центра. Рыночный ориентир, не предложение конкретного владельца. Депозит отдельно.",
           "components": []
         },
@@ -1222,7 +1222,7 @@
           "source": "Nomadlio",
           "sourceUrl": "https://nomadlio.com/tbilisi/cost-of-living/",
           "sourceDate": "2026-11-16",
-          "checkedAt": "2026-12-16T16:07:36.883Z",
+          "checkedAt": "2026-12-17T11:46:35.268Z",
           "note": "Одинаковая корзина для сравнения: продукты, 20 приёмов пищи в недорогом кафе и 12 кофе в месяц. Это выбранный сценарий питания, не универсальная норма.",
           "components": [
             {
@@ -1327,7 +1327,7 @@
           "source": "Nomadlio",
           "sourceUrl": "https://nomadlio.com/tbilisi/cost-of-living/",
           "sourceDate": "2026-11-16",
-          "checkedAt": "2026-12-16T16:07:36.883Z",
+          "checkedAt": "2026-12-17T11:46:35.268Z",
           "note": "Коммунальные услуги небольшой квартиры по данным источника. Площадь не указана.",
           "components": []
         },
@@ -1341,7 +1341,7 @@
           "source": "Nomadlio",
           "sourceUrl": "https://nomadlio.com/tbilisi/cost-of-living/",
           "sourceDate": "2026-11-16",
-          "checkedAt": "2026-12-16T16:07:36.883Z",
+          "checkedAt": "2026-12-17T11:46:35.268Z",
           "note": "Отдельный домашний интернет. В этом сценарии не включён в аренду.",
           "components": []
         },
@@ -1355,7 +1355,7 @@
           "basis": "person",
           "period": "monthly",
           "sourceDate": null,
-          "checkedAt": "2026-12-16T16:07:36.883Z",
+          "checkedAt": "2026-12-17T11:46:35.268Z",
           "note": "Everything Unlimited: пакет на 30 дней, 50 ГБ по правилам добросовестного использования. На странице отмечен как Promo; цена продления и доступность проверяются у оператора. SIM и подключение отдельно."
         },
         "transport": {
@@ -1368,7 +1368,7 @@
           "source": "Nomadlio",
           "sourceUrl": "https://nomadlio.com/tbilisi/cost-of-living/",
           "sourceDate": "2026-11-16",
-          "checkedAt": "2026-12-16T16:07:36.883Z",
+          "checkedAt": "2026-12-17T11:46:35.268Z",
           "note": "20 поездок на такси по 5 км в месяц: посадка + расстояние. Без ожидания, повышенного спроса и аэропортовых сборов.",
           "components": [
             {
@@ -1397,7 +1397,7 @@
           "source": "Nomadlio",
           "sourceUrl": "https://nomadlio.com/tbilisi/cost-of-living/",
           "sourceDate": "2026-11-16",
-          "checkedAt": "2026-12-16T16:07:36.883Z",
+          "checkedAt": "2026-12-17T11:46:35.268Z",
           "note": "Квартира с тремя спальнями вне центра. Ориентир для семьи, не конкретное предложение; депозит отдельно.",
           "components": []
         },
@@ -1411,7 +1411,7 @@
           "source": "Nomadlio",
           "sourceUrl": "https://nomadlio.com/tbilisi/cost-of-living/",
           "sourceDate": "2026-11-16",
-          "checkedAt": "2026-12-16T16:07:36.883Z",
+          "checkedAt": "2026-12-17T11:46:35.268Z",
           "note": "Коммунальные услуги для квартиры 85 м². Это выбранный ориентир площади, а не норматив на семью.",
           "components": []
         }
@@ -1419,7 +1419,7 @@
     },
     "yerevan": {
       "currency": "AMD",
-      "fetchedAt": "2026-12-16T16:07:36.883Z",
+      "fetchedAt": "2026-12-17T11:46:35.268Z",
       "items": {
         "rent": {
           "amount": "543.83",
@@ -1431,7 +1431,7 @@
           "source": "Nomadlio",
           "sourceUrl": "https://nomadlio.com/yerevan/cost-of-living/",
           "sourceDate": "2026-11-16",
-          "checkedAt": "2026-12-16T16:07:36.883Z",
+          "checkedAt": "2026-12-17T11:46:35.268Z",
           "note": "Квартира с одной спальней вне центра. Рыночный ориентир, не предложение конкретного владельца. Депозит отдельно.",
           "components": []
         },
@@ -1445,7 +1445,7 @@
           "source": "Nomadlio",
           "sourceUrl": "https://nomadlio.com/yerevan/cost-of-living/",
           "sourceDate": "2026-11-16",
-          "checkedAt": "2026-12-16T16:07:36.883Z",
+          "checkedAt": "2026-12-17T11:46:35.268Z",
           "note": "Одинаковая корзина для сравнения: продукты, 20 приёмов пищи в недорогом кафе и 12 кофе в месяц. Это выбранный сценарий питания, не универсальная норма.",
           "components": [
             {
@@ -1550,7 +1550,7 @@
           "source": "Nomadlio",
           "sourceUrl": "https://nomadlio.com/yerevan/cost-of-living/",
           "sourceDate": "2026-11-16",
-          "checkedAt": "2026-12-16T16:07:36.883Z",
+          "checkedAt": "2026-12-17T11:46:35.268Z",
           "note": "Коммунальные услуги небольшой квартиры по данным источника. Площадь не указана.",
           "components": []
         },
@@ -1564,7 +1564,7 @@
           "source": "Nomadlio",
           "sourceUrl": "https://nomadlio.com/yerevan/cost-of-living/",
           "sourceDate": "2026-11-16",
-          "checkedAt": "2026-12-16T16:07:36.883Z",
+          "checkedAt": "2026-12-17T11:46:35.268Z",
           "note": "Отдельный домашний интернет. В этом сценарии не включён в аренду.",
           "components": []
         },
@@ -1578,7 +1578,7 @@
           "basis": "person",
           "period": "monthly",
           "sourceDate": null,
-          "checkedAt": "2026-12-16T16:07:36.883Z",
+          "checkedAt": "2026-12-17T11:46:35.268Z",
           "note": "Level Up+ 3000: пакет на 30 дней. Используется обычная цена, без акций со смартфоном. Разовая активация и услуги сверх пакета отдельно; ограничения раздачи интернета и объём трафика проверяйте у оператора."
         },
         "transport": {
@@ -1591,7 +1591,7 @@
           "source": "Nomadlio",
           "sourceUrl": "https://nomadlio.com/yerevan/cost-of-living/",
           "sourceDate": "2026-11-16",
-          "checkedAt": "2026-12-16T16:07:36.883Z",
+          "checkedAt": "2026-12-17T11:46:35.268Z",
           "note": "20 поездок на такси по 5 км в месяц: посадка + расстояние. Без ожидания, повышенного спроса и аэропортовых сборов.",
           "components": [
             {
@@ -1620,7 +1620,7 @@
           "source": "Nomadlio",
           "sourceUrl": "https://nomadlio.com/yerevan/cost-of-living/",
           "sourceDate": "2026-11-16",
-          "checkedAt": "2026-12-16T16:07:36.883Z",
+          "checkedAt": "2026-12-17T11:46:35.268Z",
           "note": "Квартира с тремя спальнями вне центра. Ориентир для семьи, не конкретное предложение; депозит отдельно.",
           "components": []
         },
@@ -1634,7 +1634,7 @@
           "source": "Nomadlio",
           "sourceUrl": "https://nomadlio.com/yerevan/cost-of-living/",
           "sourceDate": "2026-11-16",
-          "checkedAt": "2026-12-16T16:07:36.883Z",
+          "checkedAt": "2026-12-17T11:46:35.268Z",
           "note": "Коммунальные услуги для квартиры 85 м². Это выбранный ориентир площади, а не норматив на семью.",
           "components": []
         }
@@ -1642,7 +1642,7 @@
     },
     "belgrade": {
       "currency": "RSD",
-      "fetchedAt": "2026-12-16T16:07:36.883Z",
+      "fetchedAt": "2026-12-17T11:46:35.268Z",
       "items": {
         "rent": {
           "amount": "501.40",
@@ -1654,7 +1654,7 @@
           "source": "Nomadlio",
           "sourceUrl": "https://nomadlio.com/belgrade/cost-of-living/",
           "sourceDate": "2026-11-16",
-          "checkedAt": "2026-12-16T16:07:36.883Z",
+          "checkedAt": "2026-12-17T11:46:35.268Z",
           "note": "Квартира с одной спальней вне центра. Рыночный ориентир, не предложение конкретного владельца. Депозит отдельно.",
           "components": []
         },
@@ -1668,7 +1668,7 @@
           "source": "Nomadlio",
           "sourceUrl": "https://nomadlio.com/belgrade/cost-of-living/",
           "sourceDate": "2026-11-16",
-          "checkedAt": "2026-12-16T16:07:36.883Z",
+          "checkedAt": "2026-12-17T11:46:35.268Z",
           "note": "Одинаковая корзина для сравнения: продукты, 20 приёмов пищи в недорогом кафе и 12 кофе в месяц. Это выбранный сценарий питания, не универсальная норма.",
           "components": [
             {
@@ -1773,7 +1773,7 @@
           "source": "Nomadlio",
           "sourceUrl": "https://nomadlio.com/belgrade/cost-of-living/",
           "sourceDate": "2026-11-16",
-          "checkedAt": "2026-12-16T16:07:36.883Z",
+          "checkedAt": "2026-12-17T11:46:35.268Z",
           "note": "Коммунальные услуги небольшой квартиры по данным источника. Площадь не указана.",
           "components": []
         },
@@ -1787,7 +1787,7 @@
           "source": "Nomadlio",
           "sourceUrl": "https://nomadlio.com/belgrade/cost-of-living/",
           "sourceDate": "2026-11-16",
-          "checkedAt": "2026-12-16T16:07:36.883Z",
+          "checkedAt": "2026-12-17T11:46:35.268Z",
           "note": "Отдельный домашний интернет. В этом сценарии не включён в аренду.",
           "components": []
         },
@@ -1801,7 +1801,7 @@
           "basis": "person",
           "period": "monthly",
           "sourceDate": null,
-          "checkedAt": "2026-12-16T01:22:17.905Z",
+          "checkedAt": "2026-12-17T11:46:35.268Z",
           "note": "Mega plan: обычная цена пакета на 30 дней, без временной скидки на SIM или перенос номера. Объём трафика и условия — на странице оператора. Требуется регистрация SIM; подключение отдельно."
         },
         "transport": {
@@ -1814,7 +1814,7 @@
           "source": "Nomadlio",
           "sourceUrl": "https://nomadlio.com/belgrade/cost-of-living/",
           "sourceDate": "2026-11-16",
-          "checkedAt": "2026-12-16T16:07:36.883Z",
+          "checkedAt": "2026-12-17T11:46:35.268Z",
           "note": "20 поездок на такси по 5 км в месяц: посадка + расстояние. Без ожидания, повышенного спроса и аэропортовых сборов.",
           "components": [
             {
@@ -1843,7 +1843,7 @@
           "source": "Nomadlio",
           "sourceUrl": "https://nomadlio.com/belgrade/cost-of-living/",
           "sourceDate": "2026-11-16",
-          "checkedAt": "2026-12-16T16:07:36.883Z",
+          "checkedAt": "2026-12-17T11:46:35.268Z",
           "note": "Квартира с тремя спальнями вне центра. Ориентир для семьи, не конкретное предложение; депозит отдельно.",
           "components": []
         },
@@ -1857,7 +1857,7 @@
           "source": "Nomadlio",
           "sourceUrl": "https://nomadlio.com/belgrade/cost-of-living/",
           "sourceDate": "2026-11-16",
-          "checkedAt": "2026-12-16T16:07:36.883Z",
+          "checkedAt": "2026-12-17T11:46:35.268Z",
           "note": "Коммунальные услуги для квартиры 85 м². Это выбранный ориентир площади, а не норматив на семью.",
           "components": []
         }
@@ -1865,7 +1865,7 @@
     },
     "antalya": {
       "currency": "TRY",
-      "fetchedAt": "2026-12-16T16:07:36.883Z",
+      "fetchedAt": "2026-12-17T11:46:35.268Z",
       "items": {
         "rent": {
           "amount": "411.86",
@@ -1877,7 +1877,7 @@
           "source": "Nomadlio",
           "sourceUrl": "https://nomadlio.com/antalya/cost-of-living/",
           "sourceDate": "2026-11-16",
-          "checkedAt": "2026-12-16T16:07:36.883Z",
+          "checkedAt": "2026-12-17T11:46:35.268Z",
           "note": "Квартира с одной спальней вне центра. Рыночный ориентир, не предложение конкретного владельца. Депозит отдельно.",
           "components": []
         },
@@ -1891,7 +1891,7 @@
           "source": "Nomadlio",
           "sourceUrl": "https://nomadlio.com/antalya/cost-of-living/",
           "sourceDate": "2026-11-16",
-          "checkedAt": "2026-12-16T16:07:36.883Z",
+          "checkedAt": "2026-12-17T11:46:35.268Z",
           "note": "Одинаковая корзина для сравнения: продукты, 20 приёмов пищи в недорогом кафе и 12 кофе в месяц. Это выбранный сценарий питания, не универсальная норма.",
           "components": [
             {
@@ -1996,7 +1996,7 @@
           "source": "Nomadlio",
           "sourceUrl": "https://nomadlio.com/antalya/cost-of-living/",
           "sourceDate": "2026-11-16",
-          "checkedAt": "2026-12-16T16:07:36.883Z",
+          "checkedAt": "2026-12-17T11:46:35.268Z",
           "note": "Источник публикует коммунальные услуги для 85 м². Это ориентир для этой площади; фактический счёт небольшой квартиры может отличаться.",
           "components": []
         },
@@ -2010,7 +2010,7 @@
           "source": "Nomadlio",
           "sourceUrl": "https://nomadlio.com/antalya/cost-of-living/",
           "sourceDate": "2026-11-16",
-          "checkedAt": "2026-12-16T16:07:36.883Z",
+          "checkedAt": "2026-12-17T11:46:35.268Z",
           "note": "Отдельный домашний интернет. В этом сценарии не включён в аренду.",
           "components": []
         },
@@ -2024,7 +2024,7 @@
           "source": "Nomadlio",
           "sourceUrl": "https://nomadlio.com/antalya/cost-of-living/",
           "sourceDate": "2026-11-16",
-          "checkedAt": "2026-12-16T16:07:36.883Z",
+          "checkedAt": "2026-12-17T11:46:35.268Z",
           "note": "Ориентир стоимости мобильного пакета. Оператор, объём трафика и условия подключения зависят от выбранного тарифа.",
           "components": []
         },
@@ -2038,7 +2038,7 @@
           "source": "Nomadlio",
           "sourceUrl": "https://nomadlio.com/antalya/cost-of-living/",
           "sourceDate": "2026-11-16",
-          "checkedAt": "2026-12-16T16:07:36.883Z",
+          "checkedAt": "2026-12-17T11:46:35.268Z",
           "note": "20 поездок на такси по 5 км в месяц: посадка + расстояние. Без ожидания, повышенного спроса и аэропортовых сборов.",
           "components": [
             {
@@ -2067,7 +2067,7 @@
           "source": "Nomadlio",
           "sourceUrl": "https://nomadlio.com/antalya/cost-of-living/",
           "sourceDate": "2026-11-16",
-          "checkedAt": "2026-12-16T16:07:36.883Z",
+          "checkedAt": "2026-12-17T11:46:35.268Z",
           "note": "Квартира с тремя спальнями вне центра. Ориентир для семьи, не конкретное предложение; депозит отдельно.",
           "components": []
         },
@@ -2081,7 +2081,7 @@
           "source": "Nomadlio",
           "sourceUrl": "https://nomadlio.com/antalya/cost-of-living/",
           "sourceDate": "2026-11-16",
-          "checkedAt": "2026-12-16T16:07:36.883Z",
+          "checkedAt": "2026-12-17T11:46:35.268Z",
           "note": "Коммунальные услуги для квартиры 85 м². Это выбранный ориентир площади, а не норматив на семью.",
           "components": []
         }
