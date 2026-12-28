@@ -58,20 +58,20 @@
     "KRW": "0.0612046000",
     "JPY": "0.5058930000",
     "MMK": "0.0390019000",
-    "MYR": "19.7287727327"
+    "MYR": "19.7003006615"
   },
   "quotes": {
     "MYR": {
-      "value": "19.7287727327",
-      "effectiveDate": "2026-12-24",
+      "value": "19.7003006615",
+      "effectiveDate": "2026-12-26",
       "source": "Банк России + Bank Negara Malaysia; кросс-курс через USD",
       "sourceUrl": "https://www.bnm.gov.my/exchange-rates",
       "componentDates": {
         "USD_RUB": "2026-12-26",
-        "USD_MYR": "2026-12-24"
+        "USD_MYR": "2026-12-28"
       }
     }
   },
   "status": "loaded",
-  "fetchedAt": "2026-12-27T18:57:10.736Z"
+  "fetchedAt": "2026-12-28T14:34:04.025Z"
 }
