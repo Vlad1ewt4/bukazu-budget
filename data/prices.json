@@ -5,110 +5,146 @@
   "cities": {
     "danang": {
       "currency": "VND",
-      "fetchedAt": "2026-12-31T20:57:29.080Z",
+      "fetchedAt": "2027-01-02T12:25:04.862Z",
       "items": {
         "rent": {
-          "amount": "11500000.00",
+          "amount": "9500000.00",
           "currency": "VND",
           "basis": "household",
           "period": "monthly",
           "kind": "listing_sample",
-          "samples": 14,
+          "samples": 20,
           "source": "Da Nang Apartments",
           "sourceUrl": "https://danangapartment.net/",
-          "sourceDate": "2026-12-18",
-          "checkedAt": "2026-12-27T18:57:10.736Z",
+          "sourceDate": "2027-01-02",
+          "checkedAt": "2027-01-02T12:25:04.862Z",
           "maxCheckAgeDays": 7,
-          "low": 6000000,
-          "high": 33000000,
+          "low": 5000000,
+          "high": 26500000,
           "evidence": [
             {
-              "amount": 12000000,
-              "sourceDate": "2026-12-18",
-              "url": "https://danangapartment.net/en/rentals/1-bedroom-apartment-dang-vu-hy-an-hai-20",
-              "minimumMonths": null
-            },
-            {
-              "amount": 12500000,
-              "sourceDate": "2026-12-18",
-              "url": "https://danangapartment.net/en/rentals/1-bedroom-apartment-dinh-dat-an-hai-47",
-              "minimumMonths": null
-            },
-            {
-              "amount": 10000000,
-              "sourceDate": "2026-12-18",
-              "url": "https://danangapartment.net/en/rentals/1-bedroom-apartment-do-bi-ngu-hanh-son-6",
-              "minimumMonths": null
-            },
-            {
-              "amount": 15500000,
-              "sourceDate": "2026-12-18",
-              "url": "https://danangapartment.net/en/rentals/1-bedroom-apartment-le-huu-trac-an-hai-43",
-              "minimumMonths": null
-            },
-            {
-              "amount": 15500000,
-              "sourceDate": "2026-12-18",
-              "url": "https://danangapartment.net/en/rentals/1-bedroom-apartment-le-huu-trac-an-hai-44",
-              "minimumMonths": null
-            },
-            {
-              "amount": 15500000,
-              "sourceDate": "2026-12-18",
-              "url": "https://danangapartment.net/en/rentals/1-bedroom-apartment-le-huu-trac-an-hai-45",
-              "minimumMonths": null
-            },
-            {
-              "amount": 6000000,
-              "sourceDate": "2026-12-18",
-              "url": "https://danangapartment.net/en/rentals/1-bedroom-apartment-nguyen-phuoc-lan-hoa-xuan-19",
-              "minimumMonths": null
-            },
-            {
-              "amount": 6000000,
-              "sourceDate": "2026-12-18",
-              "url": "https://danangapartment.net/en/rentals/1-bedroom-apartment-nguyen-phuoc-lan-hoa-xuan-23",
-              "minimumMonths": null
-            },
-            {
-              "amount": 6000000,
-              "sourceDate": "2026-12-18",
-              "url": "https://danangapartment.net/en/rentals/1-bedroom-apartment-nguyen-phuoc-lan-hoa-xuan-24",
-              "minimumMonths": null
-            },
-            {
-              "amount": 11000000,
-              "sourceDate": "2026-12-18",
-              "url": "https://danangapartment.net/en/rentals/1-bedroom-apartment-nguyen-tri-phuong-thanh-khe-17",
-              "minimumMonths": null
-            },
-            {
-              "amount": 11000000,
-              "sourceDate": "2026-12-18",
-              "url": "https://danangapartment.net/en/rentals/1-bedroom-apartment-nguyen-tri-phuong-thanh-khe-18",
-              "minimumMonths": null
-            },
-            {
               "amount": 14000000,
-              "sourceDate": "2026-12-18",
-              "url": "https://danangapartment.net/en/rentals/1-bedroom-apartment-nguyen-trong-nghia-son-tra-3",
+              "sourceDate": "2027-01-02",
+              "url": "https://danangapartment.net/en/rentals/1-bedroom-apartment-ba-huyen-thanh-quan-ngu-hanh-son-44",
+              "minimumMonths": null
+            },
+            {
+              "amount": 5000000,
+              "sourceDate": "2027-01-02",
+              "url": "https://danangapartment.net/en/rentals/1-bedroom-apartment-da-phuoc-3-ngu-hanh-son-2",
+              "minimumMonths": null
+            },
+            {
+              "amount": 12550000,
+              "sourceDate": "2027-01-02",
+              "url": "https://danangapartment.net/en/rentals/1-bedroom-apartment-doan-khue-hoa-cuong-80",
+              "minimumMonths": null
+            },
+            {
+              "amount": 6400000,
+              "sourceDate": "2027-01-02",
+              "url": "https://danangapartment.net/en/rentals/1-bedroom-apartment-hoa-son-9-hoa-cuong-6",
+              "minimumMonths": null
+            },
+            {
+              "amount": 12900000,
+              "sourceDate": "2027-01-02",
+              "url": "https://danangapartment.net/en/rentals/1-bedroom-apartment-le-tan-toan-an-hai-44",
               "minimumMonths": null
             },
             {
               "amount": 8000000,
-              "sourceDate": "2026-12-18",
-              "url": "https://danangapartment.net/en/rentals/1-bedroom-apartment-pham-hung-hoa-xuan",
+              "sourceDate": "2027-01-02",
+              "url": "https://danangapartment.net/en/rentals/1-bedroom-apartment-le-van-duyet-son-tra-23",
               "minimumMonths": null
             },
             {
-              "amount": 33000000,
-              "sourceDate": "2026-12-18",
-              "url": "https://danangapartment.net/en/rentals/1-bedroom-apartment-vo-nguyen-giap-an-hai-57",
+              "amount": 9500000,
+              "sourceDate": "2027-01-02",
+              "url": "https://danangapartment.net/en/rentals/1-bedroom-apartment-le-van-quy-an-hai-17",
+              "minimumMonths": null
+            },
+            {
+              "amount": 9500000,
+              "sourceDate": "2027-01-02",
+              "url": "https://danangapartment.net/en/rentals/1-bedroom-apartment-le-van-quy-an-hai-18",
+              "minimumMonths": null
+            },
+            {
+              "amount": 8000000,
+              "sourceDate": "2027-01-02",
+              "url": "https://danangapartment.net/en/rentals/1-bedroom-apartment-le-van-thu-an-hai-2",
+              "minimumMonths": null
+            },
+            {
+              "amount": 15500000,
+              "sourceDate": "2027-01-02",
+              "url": "https://danangapartment.net/en/rentals/1-bedroom-apartment-my-an-19-ngu-hanh-son-24",
+              "minimumMonths": null
+            },
+            {
+              "amount": 6000000,
+              "sourceDate": "2027-01-02",
+              "url": "https://danangapartment.net/en/rentals/1-bedroom-apartment-nguyen-dinh-chieu-ngu-hanh-son-24",
+              "minimumMonths": null
+            },
+            {
+              "amount": 9000000,
+              "sourceDate": "2027-01-02",
+              "url": "https://danangapartment.net/en/rentals/1-bedroom-apartment-nguyen-lu-an-hai",
+              "minimumMonths": null
+            },
+            {
+              "amount": 15000000,
+              "sourceDate": "2027-01-02",
+              "url": "https://danangapartment.net/en/rentals/1-bedroom-apartment-nguyen-van-linh-hai-chau-6",
+              "minimumMonths": null
+            },
+            {
+              "amount": 13000000,
+              "sourceDate": "2027-01-02",
+              "url": "https://danangapartment.net/en/rentals/1-bedroom-apartment-nguyen-xuan-khoat-an-hai-157",
+              "minimumMonths": null
+            },
+            {
+              "amount": 26500000,
+              "sourceDate": "2027-01-02",
+              "url": "https://danangapartment.net/en/rentals/1-bedroom-apartment-pham-van-an-hai-24",
+              "minimumMonths": null
+            },
+            {
+              "amount": 5500000,
+              "sourceDate": "2027-01-02",
+              "url": "https://danangapartment.net/en/rentals/1-bedroom-apartment-phan-huy-chu-ngu-hanh-son",
+              "minimumMonths": null
+            },
+            {
+              "amount": 8500000,
+              "sourceDate": "2027-01-02",
+              "url": "https://danangapartment.net/en/rentals/1-bedroom-apartment-phan-huy-thuc-an-hai",
+              "minimumMonths": null
+            },
+            {
+              "amount": 11900000,
+              "sourceDate": "2027-01-02",
+              "url": "https://danangapartment.net/en/rentals/1-bedroom-apartment-phan-tu-ngu-hanh-son-77",
+              "minimumMonths": null
+            },
+            {
+              "amount": 6500000,
+              "sourceDate": "2027-01-02",
+              "url": "https://danangapartment.net/en/rentals/1-bedroom-apartment-phan-tu-ngu-hanh-son-78",
+              "minimumMonths": null
+            },
+            {
+              "amount": 15000000,
+              "sourceDate": "2027-01-02",
+              "url": "https://danangapartment.net/en/rentals/1-bedroom-apartment-thuy-son-5-ngu-hanh-son-8",
               "minimumMonths": null
             }
           ],
-          "note": "Медиана фиксированной выборки квартир с одной спальней в разных районах. Объявлений в выборке: 14. Проверяем те же объекты в течение 7 дней, затем пересобираем выборку из первых трёх страниц (до 24 кандидатов). Это не средняя по городу; изменение состава и цены возможно при снятии объявления. Минимальный срок, депозит, включённые счета и наличие подтвердите у владельца. Если срок в объявлении не указан, пригодность для короткой аренды не подтверждена.",
-          "cohortStartedAt": "2026-12-21T13:14:23.710Z"
+          "note": "Медиана фиксированной выборки квартир с одной спальней в разных районах. Объявлений в выборке: 20. Проверяем те же объекты в течение 7 дней, затем пересобираем выборку из первых трёх страниц (до 24 кандидатов). Это не средняя по городу; изменение состава и цены возможно при снятии объявления. Минимальный срок, депозит, включённые счета и наличие подтвердите у владельца. Если срок в объявлении не указан, пригодность для короткой аренды не подтверждена.",
+          "cohortStartedAt": "2027-01-02T12:25:04.862Z"
         },
         "food": {
           "amount": "184.21",
@@ -715,7 +751,7 @@
           "basis": "person",
           "period": "monthly",
           "sourceDate": "2023-07-12",
-          "checkedAt": "2027-01-01T21:23:04.509Z",
+          "checkedAt": "2027-01-02T12:25:04.862Z",
           "note": "20 поездок по 5 км на большом такси по счётчику: первый километр уже входит в начальную плату, оплачиваются ещё 4 км. Без пробок, вызова, платных дорог и аэропортовых сборов. Это опубликованная государственная сетка, не цена Grab. Статья обновлена в 2023 году; проверка страницы не подтверждает отсутствие более нового тарифа.",
           "components": [
             {
@@ -1373,7 +1409,7 @@
           "basis": "person",
           "period": "monthly",
           "sourceDate": null,
-          "checkedAt": "2027-01-01T21:23:04.509Z",
+          "checkedAt": "2027-01-02T12:25:04.862Z",
           "note": "Everything Unlimited: пакет на 30 дней, 50 ГБ по правилам добросовестного использования. На странице отмечен как Promo; цена продления и доступность проверяются у оператора. SIM и подключение отдельно."
         },
         "transport": {
@@ -1596,7 +1632,7 @@
           "basis": "person",
           "period": "monthly",
           "sourceDate": null,
-          "checkedAt": "2027-01-01T21:23:04.509Z",
+          "checkedAt": "2027-01-02T12:25:04.862Z",
           "note": "Level Up+ 3000: пакет на 30 дней. Используется обычная цена, без акций со смартфоном. Разовая активация и услуги сверх пакета отдельно; ограничения раздачи интернета и объём трафика проверяйте у оператора."
         },
         "transport": {
@@ -1819,7 +1855,7 @@
           "basis": "person",
           "period": "monthly",
           "sourceDate": null,
-          "checkedAt": "2027-01-01T21:23:04.509Z",
+          "checkedAt": "2027-01-02T12:25:04.862Z",
           "note": "Mega plan: обычная цена пакета на 30 дней, без временной скидки на SIM или перенос номера. Объём трафика и условия — на странице оператора. Требуется регистрация SIM; подключение отдельно."
         },
         "transport": {
@@ -2108,23 +2144,29 @@
   },
   "note": "Рыночные ориентиры из открытых страниц, дополненные прямыми объявлениями и тарифами. Дата страницы не подтверждает свежесть каждого исходного наблюдения. Точные предложения проверяйте перед оплатой.",
   "rentalCohort": {
-    "createdAt": "2026-12-21T13:14:23.710Z",
+    "createdAt": "2027-01-02T12:25:04.862Z",
     "urls": [
-      "https://danangapartment.net/en/rentals/1-bedroom-apartment-dang-vu-hy-an-hai-20",
-      "https://danangapartment.net/en/rentals/1-bedroom-apartment-dinh-dat-an-hai-47",
-      "https://danangapartment.net/en/rentals/1-bedroom-apartment-do-bi-ngu-hanh-son-6",
-      "https://danangapartment.net/en/rentals/1-bedroom-apartment-hoi-kieng-11-ngu-hanh-son-18",
-      "https://danangapartment.net/en/rentals/1-bedroom-apartment-le-huu-trac-an-hai-43",
-      "https://danangapartment.net/en/rentals/1-bedroom-apartment-le-huu-trac-an-hai-44",
-      "https://danangapartment.net/en/rentals/1-bedroom-apartment-le-huu-trac-an-hai-45",
-      "https://danangapartment.net/en/rentals/1-bedroom-apartment-nguyen-phuoc-lan-hoa-xuan-19",
-      "https://danangapartment.net/en/rentals/1-bedroom-apartment-nguyen-phuoc-lan-hoa-xuan-23",
-      "https://danangapartment.net/en/rentals/1-bedroom-apartment-nguyen-phuoc-lan-hoa-xuan-24",
-      "https://danangapartment.net/en/rentals/1-bedroom-apartment-nguyen-tri-phuong-thanh-khe-17",
-      "https://danangapartment.net/en/rentals/1-bedroom-apartment-nguyen-tri-phuong-thanh-khe-18",
-      "https://danangapartment.net/en/rentals/1-bedroom-apartment-nguyen-trong-nghia-son-tra-3",
-      "https://danangapartment.net/en/rentals/1-bedroom-apartment-pham-hung-hoa-xuan",
-      "https://danangapartment.net/en/rentals/1-bedroom-apartment-vo-nguyen-giap-an-hai-57"
+      "https://danangapartment.net/en/rentals/1-bedroom-apartment-ba-huyen-thanh-quan-ngu-hanh-son-44",
+      "https://danangapartment.net/en/rentals/1-bedroom-apartment-da-phuoc-3-ngu-hanh-son-2",
+      "https://danangapartment.net/en/rentals/1-bedroom-apartment-doan-khue-hoa-cuong-80",
+      "https://danangapartment.net/en/rentals/1-bedroom-apartment-hoa-son-9-hoa-cuong-6",
+      "https://danangapartment.net/en/rentals/1-bedroom-apartment-le-tan-toan-an-hai-44",
+      "https://danangapartment.net/en/rentals/1-bedroom-apartment-le-van-duyet-son-tra-23",
+      "https://danangapartment.net/en/rentals/1-bedroom-apartment-le-van-quy-an-hai-17",
+      "https://danangapartment.net/en/rentals/1-bedroom-apartment-le-van-quy-an-hai-18",
+      "https://danangapartment.net/en/rentals/1-bedroom-apartment-le-van-thu-an-hai-2",
+      "https://danangapartment.net/en/rentals/1-bedroom-apartment-my-an-19-ngu-hanh-son-24",
+      "https://danangapartment.net/en/rentals/1-bedroom-apartment-nguyen-dinh-chieu-ngu-hanh-son-24",
+      "https://danangapartment.net/en/rentals/1-bedroom-apartment-nguyen-lu-an-hai",
+      "https://danangapartment.net/en/rentals/1-bedroom-apartment-nguyen-van-linh-hai-chau-6",
+      "https://danangapartment.net/en/rentals/1-bedroom-apartment-nguyen-xuan-khoat-an-hai-157",
+      "https://danangapartment.net/en/rentals/1-bedroom-apartment-pham-van-an-hai-24",
+      "https://danangapartment.net/en/rentals/1-bedroom-apartment-phan-huy-chu-ngu-hanh-son",
+      "https://danangapartment.net/en/rentals/1-bedroom-apartment-phan-huy-thuc-an-hai",
+      "https://danangapartment.net/en/rentals/1-bedroom-apartment-phan-tu-ngu-hanh-son-77",
+      "https://danangapartment.net/en/rentals/1-bedroom-apartment-phan-tu-ngu-hanh-son-78",
+      "https://danangapartment.net/en/rentals/1-bedroom-apartment-thuy-son-5-ngu-hanh-son-8",
+      "https://danangapartment.net/en/rentals/apartment-son-tra-6fe6dbb230ec61ba2f51"
     ]
   }
 }
